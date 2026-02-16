@@ -1,0 +1,10 @@
+{
+  "id": "yandex-sync",
+  "name": "Yandex Cloud Sync",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Sync your vault to Yandex Object Storage (S3-compatible)",
+  "author": "Semyon Koltsov",
+  "authorUrl": "https://github.com/Koltsov1998",
+  "isDesktopOnly": false
+}

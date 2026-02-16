@@ -1,0 +1,20 @@
+{
+  "name": "obsidian-yandex-sync",
+  "version": "1.0.0",
+  "description": "Sync Obsidian vault to Yandex Object Storage",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": ["obsidian", "plugin", "yandex", "sync"],
+  "author": "Semyon Koltsov",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "obsidian": "^1.4.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.450.0"
+  }
+}
